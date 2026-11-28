@@ -1,7 +1,10 @@
 {
   "schema": 1,
   "engine": "ProsperoEden",
-  "commit": "8f392248f7d49fc2be47f60ad7764ac5a392b1fe",
+  "commit": "a26ba788222465ec7fb94dc813958fc749734e07",
+  "patchSha256": "51b27944db96a605599186a546f63ee407a6829ba6adb5b30e3635ec16ae5523",
+  "provenanceSha256": "4512541598812d9838ae8b55148849466a68be98b7c7102b41a1254f2de04049",
+  "sourcesSha256": "70d513193442cc2bc0dc2c025e07f2c92b176f1a582bcdf636362ac3d0eff84b",
   "executable": "emulation/eboot.bin",
   "dataRoot": "/data/botty/emulation/switch",
   "standalone": true,
@@ -9,5 +12,5 @@
   "privateProvisioning": true,
   "configuration": true,
   "configurationProtocol": 1,
-  "engineSha256": "dfccbcb05261025e400c812c945306b6ca07ade2e8a5b8588256d5ae2094d6f1"
+  "engineSha256": "82c39ffdce02a836e5fc2c58b3d510e966605bd816076b3e7cffc3de322b3024"
 }

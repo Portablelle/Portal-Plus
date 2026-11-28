@@ -2,10 +2,10 @@ import { sha256 } from './transmission.js';
 import { sleep } from './ps5-io.js';
 import { diagnosticError, safeLog } from './diagnostics.js';
 export const MANAGER_ROOT='/data/botty/manager';
-const VERSION='1.10.2';
+const VERSION='1.10.7';
 const APP=MANAGER_ROOT+'/'+VERSION;
 const BASE='./apps/botty/';
-const HASH = 'dc1290faec4514bf769fc5adbbd9edc9389d40827edc7ba5c041fbc6f7902592';
+const HASH = '9ed562f5eacd7807521a3892749fbfba4b16990ab362ba89c872f3a169c2dd0c';
 const encoder=new TextEncoder();
 export async function managerInstalled(io) {
   const bytes=await io.readFile(MANAGER_ROOT+'/installed.json',4096);

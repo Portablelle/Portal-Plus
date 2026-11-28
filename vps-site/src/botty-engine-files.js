@@ -1,6 +1,7 @@
 // Generated from Botty emulation/runtime-files.json, pinned ProsperoEden 1.004.000.
 export const embeddedRuntimeFiles = [
   "emulation-runtime.json",
+  "emulation/botty-engine.json",
   "emulation/core-homebrew.nro",
   "emulation/eboot.bin",
   "emulation/lapy-manifest.json",
@@ -8,6 +9,7 @@ export const embeddedRuntimeFiles = [
   "emulation/launcher-runtime.json",
   "emulation/licenses/Lapy-MIT.txt",
   "emulation/licenses/Montserrat-OFL.txt",
+  "emulation/mihawkgen/network.fgw",
   "emulation/sce_module/libc.prx",
   "emulation/sce_sys/icon0.png",
   "emulation/sce_sys/param.json",
@@ -71,5 +73,14 @@ export const embeddedRuntimeFiles = [
   "emulation/ui/sounds/toggle_01.wav",
   "emulation/ui/sounds/toggle_02.wav",
   "emulation/ui/sounds/toggle_03.wav",
-  "emulation/ui/sounds/welcome_01.wav"
+  "emulation/ui/sounds/welcome_01.wav",
+  "emulation/ultracam/LICENSE.md",
+  "emulation/ultracam/NOTICE.md",
+  "emulation/ultracam/botw/exefs/main.npdm",
+  "emulation/ultracam/botw/exefs/subsdk3",
+  "emulation/ultracam/botw/romfs/UltraCam/maxlastbreath.ini",
+  "emulation/ultracam/botw190/LICENSE.md",
+  "emulation/ultracam/botw190/NOTICE.md",
+  "emulation/ultracam/botw190/patches.json",
+  "emulation/ultracam/manifest.json"
 ];
