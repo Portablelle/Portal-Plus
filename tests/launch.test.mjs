@@ -428,7 +428,7 @@ function embeddedFixture() {
   f.options.digest = async bytes => Buffer.from(bytes).equals(Buffer.from(combined)) ? nativeHash : createHash('sha256').update(bytes).digest('hex');
   f.options.fetchFile = async url => {
     if (url.startsWith('/private/')) throw Error('private endpoint offline');
-    const bytes = url.endsWith('/manifest.json') ? combined : engine.get(url.replace('./apps/botty-native/', ''));
+    const bytes = url === './apps/botty-native/manifest.json' ? combined : engine.get(url.replace('./apps/botty-native/', ''));
     return bytes ? {ok: true, arrayBuffer: async () => bytes.buffer} : fetchOriginal(url);
   };
   return f;
@@ -439,7 +439,7 @@ test('legacy 13-file Botty packages remain installable without private provision
   const legacy = encode(manifest), fetchOriginal = f.options.fetchFile;
   f.files.delete('/data/botty/emulation/switch/private-runtime.json');
   f.options.digest = async bytes => Buffer.from(bytes).equals(Buffer.from(legacy)) ? nativeHash : createHash('sha256').update(bytes).digest('hex');
-  f.options.fetchFile = async url => url.endsWith('/manifest.json') ? {ok: true, arrayBuffer: async () => legacy.buffer} : fetchOriginal(url);
+  f.options.fetchFile = async url => url === './apps/botty-native/manifest.json' ? {ok: true, arrayBuffer: async () => legacy.buffer} : fetchOriginal(url);
   await installNative(f.io, f.options);
   assert.equal(f.writes.length, 13);
   assert(!f.downloads.some(url => url.startsWith('/private/')));

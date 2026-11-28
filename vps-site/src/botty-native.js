@@ -10,7 +10,7 @@ const JOURNAL = '/data/botty/native/update.json';
 const BACKUPS = '/data/botty/native/backups';
 // Native executables exceed 16 MiB; keep a bounded allowance for older copies too.
 const MAX_NATIVE_FILE_BYTES = 128 * 1024 * 1024;
-const HASH = '29fcdef8749a6ea3e5ef7164e5faa3d8e81acd16a4045a2d61166a2bd6dc8363';
+const HASH = '137f320e42a081c79a1678c3615ff35382f83e901857177e45c933a33fcecfe1';
 const FILES = ['assets/Manrope-OFL.txt', 'assets/build.txt', 'assets/nebula.rgb', 'assets/courier.rgba', 'assets/extractor.rgba', 'assets/vault.rgba', 'assets/ui-font.bin', 'eboot.bin', 'sce_module/libc.prx', 'sce_sys/icon0.png', 'sce_sys/pic0.dds', 'sce_sys/param.json', 'sce_sys/snd0.at9'];
 
 function enginePath(path) {

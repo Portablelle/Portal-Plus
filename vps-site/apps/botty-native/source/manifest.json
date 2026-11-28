@@ -1,73 +1,73 @@
 {
   "schema": 1,
   "archive": "botty-native-source.tar.gz",
-  "size": 1176659844,
-  "sha256": "dd210c311e76a04d7f75680a7df73062e3d1b8716ffa6dd8c8bc5aaccf523970",
+  "size": 1191840024,
+  "sha256": "23fd29d96cc298e4b582b92020ec76babc206b5f081f4268d26390374bd125f0",
   "parts": [
     {
       "path": "source/native-source.part001",
       "size": 94371840,
-      "sha256": "b296786b506613bf1fa336a880505c3151d43f7665b8413d468f8a5f018469d7"
+      "sha256": "9f03d07376cef91b5d7f42d3605db9c6db02827b5f18a2eab8fed0342e462517"
     },
     {
       "path": "source/native-source.part002",
       "size": 94371840,
-      "sha256": "87e474b8aefa426aa1539d7433edd9a7fba6a7c18bd156ad7eede72a2779d22f"
+      "sha256": "9e6e492e05d3dd1e3a9219c817123476a9f8136053055ef9fef4a40a987d0a6d"
     },
     {
       "path": "source/native-source.part003",
       "size": 94371840,
-      "sha256": "a8d15190cab7949a3d3969605fed9fcd4e79fa0f31d03a14d4b267a42fe3cdba"
+      "sha256": "4f675ed82cbac561cbcaa34313aa9165531876d33723aa98ca4bdd0b0f3ece1f"
     },
     {
       "path": "source/native-source.part004",
       "size": 94371840,
-      "sha256": "f39c3585023b1f4bc22109b3a0929f96ab9cb051cf34f2f29b8e7d7004235916"
+      "sha256": "86202842e79f6b90e78ca343cad908707a1c4553cac0c1ffe2725e41a4b6f56c"
     },
     {
       "path": "source/native-source.part005",
       "size": 94371840,
-      "sha256": "49d032902dfcad45c63b4af45ddaf7cddfa589a5b8e6a3b2f71ecded901b8faa"
+      "sha256": "1a37c9ab2025079be6b31c3dad9d2cc82d38e0658f267a8d1fe3d2312a995b03"
     },
     {
       "path": "source/native-source.part006",
       "size": 94371840,
-      "sha256": "42a8ff38aa7cb6063cc26af01f923fda11d235a85f09f100eb2a5a04b66fe5b6"
+      "sha256": "2efb8f2dd94a4bd224d55199e549dbc84e47934ef70ac9250bee6e2f89917720"
     },
     {
       "path": "source/native-source.part007",
       "size": 94371840,
-      "sha256": "04580a69efeb2e7e7e7f225abe80144bce841aa5f5aa9b945a3a84452a7442e4"
+      "sha256": "3d2589412aac72c79bd51fc1f6b045de1fbcad45ae0714f52ac264604e7a3e38"
     },
     {
       "path": "source/native-source.part008",
       "size": 94371840,
-      "sha256": "d5e312a2a3b41d30102fa45d1e846986bbc06c44e40b0239b8dbbef75bf51d19"
+      "sha256": "5807d96ab7e9b9fb4e34e16d8310fd0e8bf3a60c5c5c2c29b82e379cdf2a1a3b"
     },
     {
       "path": "source/native-source.part009",
       "size": 94371840,
-      "sha256": "fd3f1e3293b8289396eaf9f4af875cac05252dbaa37387cd530f47dfb835a6dc"
+      "sha256": "68cea71ebb598358618a80020766d1408c284f520843cb469700fea2470be59c"
     },
     {
       "path": "source/native-source.part010",
       "size": 94371840,
-      "sha256": "d8b3e17e5545bdfa302710f24914a6ace7e84d94ff0aa3a66eb509700e080e3c"
+      "sha256": "b9bc0b483b265609b4a89bb1f8362885926e874f57328c824f488e373039f59b"
     },
     {
       "path": "source/native-source.part011",
       "size": 94371840,
-      "sha256": "06eba63f4ce3490a3e5abf820de85204356c157445df4c201ea34570e16e6223"
+      "sha256": "937c0943331881132c150b4fdaacc626807e7794798d6cc6465ef0b3cf44b40e"
     },
     {
       "path": "source/native-source.part012",
       "size": 94371840,
-      "sha256": "65c9c2ed729043281a4239a2494c5173769493c519986224d3542feffe5c8fdf"
+      "sha256": "8a1a4af2000da2f8f55ee170d6dc09e6cd726cbaa9b33c4f7f005ba7c2cd6039"
     },
     {
       "path": "source/native-source.part013",
-      "size": 44197764,
-      "sha256": "665b0e7ddc713d9a4b4df68644fbd2eed23a8d4dc4dcc812aa95c34fcdd964fb"
+      "size": 59377944,
+      "sha256": "909e28a734d1384d7cb70ebbf9b56ca036a1c3f5b3ec96beca09e7f0bf405611"
     }
   ]
 }

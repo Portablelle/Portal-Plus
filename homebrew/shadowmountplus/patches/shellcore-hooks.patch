@@ -1,8 +1,8 @@
 diff --git a/src/sm_shellcore_hooks.c b/src/sm_shellcore_hooks.c
-index 36dc3a1..32bb6b6 100644
+index 2d394e1..d2454ff 100644
 --- a/src/sm_shellcore_hooks.c
 +++ b/src/sm_shellcore_hooks.c
-@@ -110,6 +110,7 @@ typedef struct {
+@@ -111,6 +111,7 @@ typedef struct {
    uintptr_t bridge_address;
    size_t bridge_size;
    size_t hook_count;
@@ -10,7 +10,7 @@ index 36dc3a1..32bb6b6 100644
    shellcore_hook_record_t hooks[SHELLCORE_MAX_HOOK_COUNT];
  } shellcore_hooks_state_t;
  
-@@ -567,6 +568,45 @@ static bool populate_bridge(const shellcore_hooks_state_t *hooks,
+@@ -568,6 +569,45 @@ static bool populate_bridge(const shellcore_hooks_state_t *hooks,
    return true;
  }
  
@@ -56,7 +56,7 @@ index 36dc3a1..32bb6b6 100644
  static bool install_hooks_for_pid(pid_t pid) {
    const size_t base_blob_size =
        (size_t)(sm_shellcore_bridge_base_end -
-@@ -627,14 +667,8 @@ static bool install_hooks_for_pid(pid_t pid) {
+@@ -628,14 +668,8 @@ static bool install_hooks_for_pid(pid_t pid) {
     * Retain the cave and every patched text page before changing any bytes.
     * Keep them for ShellCore's lifetime: shutdown retains an inactive cave that
     * a thread may still be executing, and replacements reuse the same pages. */
@@ -73,7 +73,7 @@ index 36dc3a1..32bb6b6 100644
        log_debug("  [SHELLCORE] could not retain hook pages; hooks not installed");
        goto done;
      }
-@@ -750,6 +784,7 @@ static bool install_hooks_for_pid(pid_t pid) {
+@@ -751,6 +785,7 @@ static bool install_hooks_for_pid(pid_t pid) {
      }
    }
  
@@ -81,7 +81,7 @@ index 36dc3a1..32bb6b6 100644
    hooks.status = SHELLCORE_HOOKS_READY;
    hooks.enabled = true;
    ok = true;
-@@ -796,39 +831,42 @@ static bool hook_installed(pid_t pid, size_t index) {
+@@ -803,39 +838,42 @@ static bool hook_installed(pid_t pid, size_t index) {
    const shellcore_hook_record_t *hook = &g_hooks.hooks[index];
    uintptr_t target = g_hooks.remote.targets[hook->target];
    uintptr_t destination = remote_bridge_symbol(k_hook_symbols[index]);
@@ -149,7 +149,7 @@ index 36dc3a1..32bb6b6 100644
  }
  
  // Caller owns g_install_mutex. Restore only our own missing patches, never
-@@ -862,6 +900,7 @@ static bool refresh_hooks_locked(void) {
+@@ -869,6 +907,7 @@ static bool refresh_hooks_locked(void) {
    if (!sm_shellcore_remote_resolve(pid, &remote) ||
        remote.image_base != g_hooks.remote.image_base ||
        remote.offsets != g_hooks.remote.offsets ||

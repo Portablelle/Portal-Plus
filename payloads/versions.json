@@ -16,14 +16,14 @@
     },
     {
       "file": "shadowmountplus.elf",
-      "version": "1.7beta11-botty.1",
-      "digest": "sha256:dcd03cdb8360c640b4b213f0ed8cdfbd749884ad727e2cb9e506e96003f4272d",
-      "upstream_version": "1.7beta11",
-      "upstream_digest": "sha256:08c843018750bef013fe3a4de5f80c5c9738c6c2dafa2406e6b6e68d7585f3da",
-      "upstream_url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta11/shadowmountplus.elf",
-      "upstream_published_at": "2026-10-29T21:22:45Z",
+      "version": "1.7beta12-botty.1",
+      "digest": "sha256:6cf053a17ceaafc7870307e7a6820d267192540708b99bbdfc3ad7a45ddffb75",
+      "upstream_version": "1.7beta12",
+      "upstream_digest": "sha256:8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
+      "upstream_url": "https://github.com/drakmor/ShadowMountPlus/releases/download/1.7beta12/shadowmountplus.elf",
+      "upstream_published_at": "2026-11-08T20:02:14Z",
       "source": "homebrew/shadowmountplus",
-      "source_revision": "30c5a2b791ada7a78ccbda92f4bc3b1fa1cf27dd",
+      "source_revision": "cef1579a496240f14d0aad28397b02f283a25b7a",
       "corresponding_source": "vps-site/payloads/shadowmountplus-source.tar.gz"
     },
     {

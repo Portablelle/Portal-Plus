@@ -1,10 +1,20 @@
-# ShadowMountPlus 1.7beta11-botty.1
+# ShadowMountPlus 1.7beta12-botty.1
 
-Modified upstream [1.7beta11](https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta11),
-a prerelease pinned to `30c5a2b791ada7a78ccbda92f4bc3b1fa1cf27dd`.
+Modified upstream [1.7beta12](https://github.com/drakmor/ShadowMountPlus/releases/tag/1.7beta12),
+a prerelease pinned to `cef1579a496240f14d0aad28397b02f283a25b7a`.
 Portal+ delivers this payload; its version is independent of Botty+ and Portal+.
 
 ## Upstream improvements
+
+Beta12 introduces configuration format v2 with separate `config.ini` and
+`profiles.ini`, automatic migration and runtime reloads. It improves mount and
+launch recovery (safer sandbox-layer cleanup, M.2 storage), makes library scans
+tolerate inaccessible folders and source changes, and improves metadata and
+filename handling for PS4 trophies, `sce_sys` files and dynamic libraries. It
+also adds browser back navigation, an option to disable startup library
+notifications and support for long image mount paths. The Botty patches were
+rebased onto it; `tests/run.sh` now runs upstream's own configuration regressions.
+The configuration migration is automatic and may not be readable by beta11.
 
 Beta11 unifies PC/local/SMB PKG queues, supports batches of up to 32 PC files
 with game/update/DLC ordering, retains unfinished packages after failures or
@@ -36,7 +46,7 @@ removed the legacy pause/toggle protocol. The old Botty TitleDir recovery,
 page-pinning and Kstuff guard patch files are superseded and removed. The
 consolidated `shellcore-hooks.patch` from main remains: it retains bounded read
 retries, checks the saved installed bridge and every resolved target before
-repair, and deduplicates 16 KiB page locks. Kstuff Lite remains v1.11.
+repair, and deduplicates 16 KiB page locks. Built and tested against Kstuff Lite v1.11 (the A53 Kstuff 1.15-dr-test3 pairing is untested).
 Do not use the legacy sysentvec pointer-poisoning helpers with Kstuff Lite.
 
 ## Retained Botty integration
