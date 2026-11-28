@@ -136,7 +136,7 @@ for (const failed of [false, true]) test('elapsed timer is quiet, absent during 
 });
 
 test('unsupported firmware still emits terminal failure before any operation', async () => {
-  const f = fixture({ firmware: '13.00' });
+  const f = fixture({ firmware: '11.60' });
   await assert.rejects(launchSession(f.options), /supports PS5 firmware/);
   assert.deepEqual(f.events, [{ type: 'end', failed: true }]);
   assert.deepEqual(f.calls, []);

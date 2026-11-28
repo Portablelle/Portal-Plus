@@ -361,7 +361,25 @@ for (let mask = 0; mask < 8; mask++) test('launch honors optional service combin
 });
 
 test('unsupported PPR firmware stops before jailbreak or installation', async () => {
-  await assert.rejects(launchSession({services:{ppr:true},firmware:'13.00',jailbreak:async()=>assert.fail('must not jailbreak')}), /up to 11.40/);
+  await assert.rejects(launchSession({services:{ppr:true},firmware:'11.60',jailbreak:async()=>assert.fail('must not jailbreak')}), /up to 11.40/);
+});
+
+for (const firmware of ['12.00', '13.00', '13.60']) test('A53 firmware ' + firmware + ' sends the A53 Kstuff and skips the separate PPR payload', async () => {
+  const events=[];
+  await launchSession({services:{ppr:true,ftp:false,rtorrent:false,cheatrunner:false},firmware,
+    jailbreak:async()=>({}),io:{},nativeIO:{},native:async()=>{},rtorrent:async()=>events.push('rtorrent'),manager:async()=>events.push('manager'),
+    send:async(_,name)=>events.push(name),wait:async()=>{},confirmPpr:async()=>assert.fail('PPR confirmation is not used with A53 Kstuff')});
+  assert.deepEqual(events,['kstuff-a53.elf','shadowmountplus.elf','manager','rtorrent']);
+});
+
+test('firmware outside the A53 range keeps the standard Kstuff', async () => {
+  for (const firmware of ['11.60', '13.61', undefined]) {
+    const events=[];
+    await launchSession({services:{ftp:false,rtorrent:false,cheatrunner:false},firmware,
+      jailbreak:async()=>({}),io:{},nativeIO:{},native:async()=>{},rtorrent:async()=>{},manager:async()=>{},
+      send:async(_,name)=>events.push(name),wait:async()=>{}});
+    assert.equal(events[0],'kstuff.elf');
+  }
 });
 
 test('compatible opt-in launch installs PPR before mounts and service startup', async () => {

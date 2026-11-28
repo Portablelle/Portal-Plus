@@ -13,8 +13,9 @@ from source_parts import source_names
 
 PUBLIC_FILES = ('index.html', 'portal.css', 'README.md', 'LICENSE')
 PAYLOADS = ('ProsperoMgr.elf', 'elfldr-ps5-1360.elf', 'ftpsrv-ps5.elf',
-            'a53_ppr_install.elf', 'kexp_2026_05_25.bin', 'kstuff.elf', 'shadowmountplus.elf')
-PAYLOAD_NOTICES = ('shadowmountplus-source.tar.gz', 'shadowmountplus-LICENSE.txt',
+            'a53_ppr_install.elf', 'kexp_2026_05_25.bin', 'kstuff.elf', 'kstuff-a53.elf',
+            'shadowmountplus.elf')
+PAYLOAD_NOTICES = ('kstuff-a53-NOTICE.md', 'shadowmountplus-source.tar.gz', 'shadowmountplus-LICENSE.txt',
                    'shadowmountplus-NOTICE.md', 'ppr-patch-source.tar.gz',
                    'ppr-patch-LICENSE.txt', 'ppr-patch-NOTICE.md')
 PACKAGE_NOTICES = {

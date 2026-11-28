@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { bindLaunchOptions, normalizeLaunchServices, supportsPpr } from '../vps-site/src/launch-options.js';
+import { bindLaunchOptions, normalizeLaunchServices, supportsPpr, usesA53Kstuff } from '../vps-site/src/launch-options.js';
 
 function fixture(saved, unavailable = false, firmware = '11.20') {
   const inputs = ['ftp', 'rtorrent', 'cheatrunner', 'ppr', 'codex', 'botty', 'opennow'].map(name => ({ name, addEventListener(_, handler) { this.change = handler; } }));
@@ -130,4 +130,14 @@ test('PPR requires explicit opt-in and compatible firmware', () => {
   f.inputs[3].checked = true; f.inputs[3].change();
   assert.equal(JSON.parse(f.saved()).ppr, true);
   assert.equal(fixture(f.saved()).control.lock().ppr, true);
+});
+
+test('A53 Kstuff range is 12.00 through 13.60 and explains the PPR option', () => {
+  for (const [fw, expected] of [['11.60', false], ['12.00', true], ['13.00', true], ['13.60', true], ['13.61', false], ['', false], [undefined, false]])
+    assert.equal(usesA53Kstuff(fw), expected, String(fw));
+  const f = fixture('{"ppr":true}', false, '13.00');
+  assert.equal(f.inputs[3].disabled, true);
+  assert.equal(f.inputs[3].checked, false);
+  assert.match(f.elements['ppr-availability'].textContent, /included in Kstuff/);
+  assert.equal(f.control.lock().ppr, false);
 });

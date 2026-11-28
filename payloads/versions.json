@@ -9,6 +9,12 @@
       "digest": "sha256:ab9a6cb4d3b1daf139d4d646e402b1cf569071acd64599c936d7a3a6164dc779"
     },
     {
+      "file": "kstuff-a53.elf",
+      "version": "1.15-dr-test3",
+      "note": "Kstuff Lite A53 build used on firmware 12.00-13.60; it installs the A53 PPR patch itself. Obtained from the maintainer's download of the EchoStretch announcement (Mediafire); no release URL or upstream digest is published.",
+      "digest": "sha256:6c3758c2cc84e3aa7e3c41952371fd04e641647d46d03f8d4bea2ab77c16ecf5"
+    },
+    {
       "file": "shadowmountplus.elf",
       "version": "1.7beta11-botty.1",
       "digest": "sha256:dcd03cdb8360c640b4b213f0ed8cdfbd749884ad727e2cb9e506e96003f4272d",
