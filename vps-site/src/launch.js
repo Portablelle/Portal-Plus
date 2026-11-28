@@ -1,6 +1,6 @@
 import { OpenNowIO, installOpenNow } from './opennow.js';
 import { CodexIO, startCodex, codexStatus } from './codex.js';
-import { normalizeLaunchServices, supportsPpr } from './launch-options.js';
+import { normalizeLaunchServices, supportsPpr, usesA53Kstuff } from './launch-options.js';
 import { CheatRunnerIO, installAndStartCheatRunner, cheatRunnerStatus } from './cheatrunner.js';
 import { PS5IO, sleep } from './ps5-io.js';
 import { NativeIO, installNative } from './botty-native.js';
@@ -15,7 +15,10 @@ import { atStage, diagnosticError, optionalFailure, safeLog } from './diagnostic
 export async function launchSession(options) {
   const emit = progressReporter(options.onProgress);
   let failed = true;
+  const a53Kstuff = usesA53Kstuff(options.firmware);
   const services = normalizeLaunchServices(options.services);
+  // The A53 Kstuff build includes PPR, so a saved PPR choice is not an error there.
+  if (a53Kstuff) services.ppr = false;
   const summary = createSessionResult(services);
   let step = 'jailbreak';
   const inspectAccess = async label => { try { await options.inspectAccess?.(label); } catch {} };
@@ -61,8 +64,8 @@ export async function launchSession(options) {
       await inspectAccess('before ' + name);
       try { return await atStage(name, () => send(runtime, name)); }
       finally { await inspectAccess('after ' + name); }
-    }, wait, report, ppr: services.ppr, onProgress: emit,
-      beforePayload(name) { step = name === 'kstuff.elf' ? 'kstuff' : name === 'a53_ppr_install.elf' ? 'ppr' : 'shadowmount'; },
+    }, wait, report, ppr: services.ppr, a53Kstuff, onProgress: emit,
+      beforePayload(name) { step = name === 'kstuff.elf' || name === 'kstuff-a53.elf' ? 'kstuff' : name === 'a53_ppr_install.elf' ? 'ppr' : 'shadowmount'; },
       confirmPpr: options.confirmPpr,
       confirmedPpr() { record('ppr', 'ready', 'Success notification confirmed by the user; no automatic startup check.'); },
       markSent() { record(step, 'unconfirmed', 'Payload sent. Startup is not confirmed; check the console notification.', { delivered: true }); },

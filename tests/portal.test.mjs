@@ -73,3 +73,13 @@ test('PPR waits for user confirmation before ShadowMountPlus', async () => {
   await assert.rejects(loadRequiredPayloads({}, {ppr:true, send:async(_,name)=>sent.push(name), wait:async()=>{}, report(){}, markSent(){}}), /requires confirmation/);
   assert.deepEqual(sent, ['kstuff.elf']);
 });
+
+test('A53 Kstuff replaces Kstuff and the separate PPR payload', async () => {
+  const events = [];
+  await loadRequiredPayloads({}, {ppr:true, a53Kstuff:true, send:async(_,name)=>events.push(name), wait:async()=>{}, report(){}, markSent(){}, confirmPpr:async()=>events.push('confirmed')});
+  assert.deepEqual(events, ['kstuff-a53.elf', 'shadowmountplus.elf']);
+});
+test('payload sender accepts the A53 Kstuff file', async () => {
+  const f=fixture();
+  assert.equal(await sendPayload(f.runtime,'kstuff-a53.elf',async url=>{assert.equal(url,'./payloads/kstuff-a53.elf');return {ok:true,arrayBuffer:async()=>f.bytes.buffer};}),f.bytes.length);
+});

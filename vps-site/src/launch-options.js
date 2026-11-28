@@ -5,6 +5,12 @@ export function supportsPpr(firmware) {
   return /^\d+\.\d{2}$/.test(firmware || '') && Number(firmware) <= 11.40;
 }
 
+// Kstuff 1.15 carries the A53 PPR patch itself on these firmwares, so the
+// separate PPR payload and its confirmation step do not apply to them.
+export function usesA53Kstuff(firmware) {
+  return /^\d+\.\d{2}$/.test(firmware || '') && Number(firmware) >= 12.00 && Number(firmware) <= 13.60;
+}
+
 export function normalizeLaunchServices(value) {
   return Object.fromEntries(SERVICES.map(name => [name, ['ppr', 'codex', 'opennow'].includes(name) ? value?.[name] === true : value?.[name] !== false]));
 }
@@ -24,12 +30,15 @@ export function bindLaunchOptions(document, browser) {
   const ppr = inputs.find(input => input.name === 'ppr');
   const rtorrent = inputs.find(input => input.name === 'rtorrent');
   const botty = inputs.find(input => input.name === 'botty');
+  const a53Kstuff = usesA53Kstuff(browser.fw_str);
   ppr.disabled = !supportsPpr(browser.fw_str);
   const pprAvailability = document.getElementById('ppr-availability');
   pprAvailability.hidden = !ppr.disabled;
-  pprAvailability.textContent = ppr.disabled
-    ? 'A53 PPR is unavailable: it supports PS5 firmware up to 11.40 only. This browser firmware is incompatible or could not be identified.'
-    : '';
+  pprAvailability.textContent = a53Kstuff
+    ? 'A53 PPR is included in Kstuff on this firmware; no separate patch or confirmation is needed.'
+    : ppr.disabled
+      ? 'A53 PPR is unavailable: it supports PS5 firmware up to 11.40 only. This browser firmware is incompatible or could not be identified.'
+      : '';
   const read = () => ({ ...services, rtorrent: services.rtorrent || services.botty, ppr: services.ppr && !ppr.disabled });
   const summarize = () => {
     rtorrent.disabled = botty.checked;

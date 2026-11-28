@@ -86,7 +86,7 @@ test('PPR confirmation is recorded separately from delivery', async () => {
 });
 
 test('preflight rejection does not claim that the jailbreak ran', async () => {
-  await assert.rejects(launchSession(fixture({ services: { ppr: true }, firmware: '12.00', jailbreak: async () => assert.fail('must not run') })), error => {
+  await assert.rejects(launchSession(fixture({ services: { ppr: true }, firmware: '11.60', jailbreak: async () => assert.fail('must not run') })), error => {
     assert.equal(error.sessionResult.components.ppr.state, 'failed');
     assert.equal(error.sessionResult.components.jailbreak.state, 'deferred');
     assert.equal(error.sessionResult.components.jailbreak.detail, 'Not executed yet.');
