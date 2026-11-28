@@ -85,7 +85,7 @@ upload, extraction, compression and other firmwares remain unvalidated on hardwa
 If an older service is running, LAUNCH stages 1.5.1 without stopping its work;
 start a fresh console session and LAUNCH to activate it.
 
-Native 01.004.000 and rTorrent 0.16.24-botty4 retain their existing versions. ShadowMountPlus is now 1.7beta11-botty.1. Existing Transmission installations need an
+Native 01.004.000 and rTorrent 0.16.24-botty4 retain their existing versions. ShadowMountPlus is now 1.7beta12-botty.1. Existing Transmission installations need an
 explicit migration before rTorrent can start; keep original metadata and downloads.
 The separate artwork service must also be updated to obtain the blank-cover fix.
 
@@ -132,17 +132,22 @@ object pool mismatch. The kernel stage combines an address leak with an
 Upstream revision is recorded in `manifest.json` and in the repository's
 `Relapse-Exploit` submodule. Preserve the upstream `LICENSE` and attribution.
 
-The bundled ShadowMountPlus `1.7beta11-botty.1` adds the upstream TV/gamepad
+The bundled ShadowMountPlus `1.7beta12-botty.1` adds the upstream TV/gamepad
 web UI, PKG/patch/DLC and backport management, plus broader PS4/homebrew support.
 It also includes SMB shares with guest/auth and read-only modes, safe USB
 ejection, and upstream scans/operations on other games during gameplay. FPKG
 games are no longer forcibly closed when entering Rest Mode. Beta11 adds unified
 PC/local/SMB PKG queues, ordered PC batches and retained unfinished packages,
 installation-time estimates, improved DLC/media detection and read-only handling,
-and fixes premature DLC failures and json-c scan memory leaks.
+and fixes premature DLC failures and json-c scan memory leaks. Beta12 introduces
+configuration format v2 (separate `config.ini` and `profiles.ini`, migrated
+automatically), safer mount/launch recovery including M.2 storage, scans that
+tolerate inaccessible folders, browser back navigation, an option to disable
+startup library notifications and longer image mount paths.
 It preserves Botty's guarded background storage operations, exact source checks,
 ShellCore hook validation/page locks and filtered-cache fallback on read-only
-media. Kstuff Lite remains v1.11. This upstream version is a prerelease and still
+media. It was built and tested against Kstuff Lite v1.11; the pairing with the A53
+Kstuff used on firmware 12.00-13.60 is untested. This upstream version is a prerelease and still
 needs console acceptance. Its [notice](payloads/shadowmountplus-NOTICE.md),
 [GPL license](payloads/shadowmountplus-LICENSE.txt) and
 [complete corresponding source](payloads/shadowmountplus-source.tar.gz)

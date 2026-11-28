@@ -34,6 +34,8 @@ static void cache_signature_add(fakelib_cache_signature_t *s, const char *path, 
   (void)path; (void)st; s->entry_count++;
 }
 #define log_debug(...) ((void)0)
+// Beta12 lowercases sce_sys names while copying; the filtered cache never needs that.
+static void lowercase_sce_sys_name(char *name) { (void)name; }
 static int remove_copy_path(const char *path) { return unlink(path); }
 static int copy_file_with_mode(const char *src, const char *dst, mode_t mode) {
   (void)mode;

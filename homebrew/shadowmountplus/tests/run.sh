@@ -15,8 +15,10 @@ ${CC:-cc} -std=c11 -Wall -Wextra -Werror -Ibuild/include tests/test_image_rebase
 python3 tests/test_storage_admission.py
 python3 tests/test_storage_capacity.py
 
-${CC:-cc} -std=gnu11 -O2 -Wall -Wextra -Werror -pthread -ffunction-sections \
-  -Wl,--gc-sections -Ibuild/include tests/test_runtime_config.c -o build/test-runtime-config
-timeout 30s ./build/test-runtime-config
+# Upstream's own configuration regressions (format v2, reloads, watches), built
+# against the vendored host json-c that build.sh prepared.
+JSON_C_CFLAGS="-I$PWD/build/.deps/json-c-host-sanitize/include" \
+JSON_C_LIBS="$PWD/build/.deps/json-c-host-sanitize/lib/libjson-c.a -lm" \
+  python3 build/tools/test_runtime_config.py --sanitize
 
 python3 tests/test_fakelib_cache.py
