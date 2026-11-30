@@ -5,7 +5,7 @@ export function supportsPpr(firmware) {
   return /^\d+\.\d{2}$/.test(firmware || '') && Number(firmware) <= 11.40;
 }
 
-// Kstuff 1.15 carries the A53 PPR patch itself on these firmwares, so the
+// Kstuff-NG carries the A53 PPR patch itself (as its FPKG patch) on these firmwares, so the
 // separate PPR payload and its confirmation step do not apply to them.
 export function usesA53Kstuff(firmware) {
   return /^\d+\.\d{2}$/.test(firmware || '') && Number(firmware) >= 12.00 && Number(firmware) <= 13.60;
