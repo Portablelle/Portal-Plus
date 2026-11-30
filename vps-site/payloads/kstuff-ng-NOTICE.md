@@ -15,8 +15,14 @@ digest published by GitHub and is recorded in `payloads/versions.json`.
 Source: [kstuff-ng-source.tar.gz](kstuff-ng-source.tar.gz) is upstream commit `153dfdb`, the
 last commit made before the release asset was uploaded. The release tag itself points at the
 repository's first commit, and the binary was not rebuilt here, so exact source-to-binary
-correspondence is not verified. BearSSL and isa-l_crypto are third-party libraries fetched by
-upstream's build and are not bundled. Later upstream commits (performance work, ShellUI patch
+correspondence is not verified. Later upstream commits (performance work, ShellUI patch
 reporting) are not part of this release.
+
+The archive also bundles the third-party libraries the payload statically links, with their
+licenses, under `module/` so the Makefile builds offline: BearSSL (MIT, revision
+`7bea48e5e850ab4cafbe68d3765cdaba13a86d6f`) and Intel isa-l_crypto (BSD-3-Clause, revision
+`e9560ce0820aad17961adba4b2d76a747f803ef6`). Those are the revisions upstream pinned shortly after
+the release asset was uploaded (commit `debc232`); at `153dfdb` its Makefile cloned the upstream
+heads instead, so the exact revisions used for the asset are not recorded.
 
 Not tested on a console by Portal+ at the time of integration.
