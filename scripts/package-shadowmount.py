@@ -33,7 +33,7 @@ shutil.copyfile(source / 'LICENSE', portal / 'shadowmountplus-LICENSE.txt')
     'migration), safer mount/launch recovery, more resilient scans and long '
     'image mount paths. Upstream provides broader hook recovery and removes '
     'legacy Kstuff control. Built and tested against Kstuff Lite v1.11; the '
-    'pairing with the A53 Kstuff 1.15-dr-test3 used on firmware 12.00-13.60 '
+    'pairing with Kstuff-NG 1.00 used on firmware 12.00-13.60 '
     'is untested. This is not the unmodified upstream release.\n\n'
     'GPL-3.0 license: [license](shadowmountplus-LICENSE.txt). Complete pinned '
     'source, patch, build recipe, tests and SDK stub license: '

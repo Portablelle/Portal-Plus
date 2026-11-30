@@ -46,7 +46,7 @@ removed the legacy pause/toggle protocol. The old Botty TitleDir recovery,
 page-pinning and Kstuff guard patch files are superseded and removed. The
 consolidated `shellcore-hooks.patch` from main remains: it retains bounded read
 retries, checks the saved installed bridge and every resolved target before
-repair, and deduplicates 16 KiB page locks. Built and tested against Kstuff Lite v1.11 (the A53 Kstuff 1.15-dr-test3 pairing is untested).
+repair, and deduplicates 16 KiB page locks. Built and tested against Kstuff Lite v1.11 (the Kstuff-NG 1.00 pairing is untested).
 Do not use the legacy sysentvec pointer-poisoning helpers with Kstuff Lite.
 
 ## Retained Botty integration

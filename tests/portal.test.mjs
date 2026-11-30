@@ -74,12 +74,12 @@ test('PPR waits for user confirmation before ShadowMountPlus', async () => {
   assert.deepEqual(sent, ['kstuff.elf']);
 });
 
-test('A53 Kstuff replaces Kstuff and the separate PPR payload', async () => {
+test('Kstuff-NG replaces Kstuff and the separate PPR payload', async () => {
   const events = [];
   await loadRequiredPayloads({}, {ppr:true, a53Kstuff:true, send:async(_,name)=>events.push(name), wait:async()=>{}, report(){}, markSent(){}, confirmPpr:async()=>events.push('confirmed')});
-  assert.deepEqual(events, ['kstuff-a53.elf', 'shadowmountplus.elf']);
+  assert.deepEqual(events, ['kstuff-ng.elf', 'shadowmountplus.elf']);
 });
-test('payload sender accepts the A53 Kstuff file', async () => {
+test('payload sender accepts the Kstuff-NG file', async () => {
   const f=fixture();
-  assert.equal(await sendPayload(f.runtime,'kstuff-a53.elf',async url=>{assert.equal(url,'./payloads/kstuff-a53.elf');return {ok:true,arrayBuffer:async()=>f.bytes.buffer};}),f.bytes.length);
+  assert.equal(await sendPayload(f.runtime,'kstuff-ng.elf',async url=>{assert.equal(url,'./payloads/kstuff-ng.elf');return {ok:true,arrayBuffer:async()=>f.bytes.buffer};}),f.bytes.length);
 });

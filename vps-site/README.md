@@ -33,10 +33,10 @@ The VPS follows the latest verified Botty+ packages committed to its separate
 `main` branch. Maintained app/service source lives in
 [Botty+](https://github.com/Portablelle/Botty-Plus); Portal+ owns its installers.
 
-On firmware 12.00 through 13.60 the launch sends `kstuff-a53.elf` (Kstuff Lite
-1.15-dr-test3) instead of `kstuff.elf`. It installs the A53 PPR patch itself, which
+On firmware 12.00 through 13.60 the launch sends `kstuff-ng.elf` (Kstuff-NG
+1.00 Beta) instead of `kstuff.elf`. It installs the A53 PPR patch itself, which
 enables FPKG, so the separate PPR payload and its CONTINUE step are skipped there.
-See its [notice](payloads/kstuff-a53-NOTICE.md).
+See its [notice](payloads/kstuff-ng-NOTICE.md).
 
 The optional **A53 PPR patch** is unchecked by default and available only on firmware
 up to 11.40. Its choice is saved in this browser. Close games and let mounts and

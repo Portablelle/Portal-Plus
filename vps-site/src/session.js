@@ -5,8 +5,8 @@ export async function loadRequiredPayloads(runtime, options) {
   const { send, report, markSent } = options;
   const emit = progressReporter(options.onProgress);
   const wait = options.wait || ((ms) => new Promise((resolve) => setTimeout(resolve, ms)));
-  // A53 Kstuff installs the PPR patch itself, so it replaces the separate PPR payload.
-  const kstuff = options.a53Kstuff === true ? 'kstuff-a53.elf' : 'kstuff.elf';
+  // Kstuff-NG installs the FPKG (PPR) patch itself, so it replaces the separate PPR payload.
+  const kstuff = options.a53Kstuff === true ? 'kstuff-ng.elf' : 'kstuff.elf';
   const ppr = options.ppr === true && options.a53Kstuff !== true;
   report("Loading Kstuff…");
   await launchStep(emit, 'kstuff', async () => {
