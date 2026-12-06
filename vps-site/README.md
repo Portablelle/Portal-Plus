@@ -34,7 +34,7 @@ The VPS follows the latest verified Botty+ packages committed to its separate
 [Botty+](https://github.com/Portablelle/Botty-Plus); Portal+ owns its installers.
 
 On firmware 12.00 through 13.60 the launch sends `kstuff-ng.elf` (Kstuff-NG
-1.00 Beta) instead of `kstuff.elf`. It installs the A53 PPR patch itself, which
+1.04 Beta) instead of `kstuff.elf`. It installs the A53 PPR patch itself, which
 enables FPKG, so the separate PPR payload and its CONTINUE step are skipped there.
 See its [notice](payloads/kstuff-ng-NOTICE.md).
 

@@ -10,13 +10,13 @@
     },
     {
       "file": "kstuff-ng.elf",
-      "version": "v1.00",
-      "published_at": "2026-11-30T02:19:34Z",
-      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.00/kstuff.elf",
-      "digest": "sha256:bcd6374418c96c1c52cee0bc2d1940e45d997e4ecd4f81ef032db65ca9aa195c",
-      "note": "Kstuff-NG 1.00 Beta, used on firmware 12.00-13.60; it installs the FPKG (A53 PPR) patch itself. Upstream release asset; SHA-256 matches the published digest.",
+      "version": "v1.04",
+      "published_at": "2026-12-04T23:19:32Z",
+      "url": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
+      "digest": "sha256:e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
+      "note": "Kstuff-NG 1.04 Beta, used on firmware 12.00-13.60; it installs the FPKG (A53 PPR) patch itself. Upstream release asset; SHA-256 matches the published digest.",
       "source": "vps-site/payloads/kstuff-ng-source.tar.gz",
-      "source_revision": "153dfdb"
+      "source_revision": "81264f45cf0fe1cb920710e143f39dd968db46ea"
     },
     {
       "file": "shadowmountplus.elf",
