@@ -1,5 +1,5 @@
 {
-  "release": "portal-plus-kstuff-ng-1.04-20261206",
+  "release": "portal-plus-payload-refresh-20261209",
   "upstream": "dd8e4e0914c5e9d066ee1f9b056be76cb992c8e0",
   "sha256": {
     "LICENSE": "27733007935689bfd85e2a13aae08144377e385b9d2aec9b72de295b9a6218f0",
@@ -614,10 +614,10 @@
     "offsets/9.20.js": "278580cde067cb876caff4a66fab445f64713dc04cf37ef708a8ad93bdde2a7b",
     "offsets/9.40.js": "be63f0e84d9dbc5fabdf278ea785e3403aea7051d575ab22e811c162f607761e",
     "offsets/9.60.js": "9dad0a62346d5c487ab0a5eebfeb710309535cd9dd3f83b5b6e437878b240273",
-    "payloads/ProsperoMgr.elf": "e7a6bb544adb2fb2a61aa9cc83b0ad15f70b32d7511a3de0f1fb88812f11983c",
+    "payloads/ProsperoMgr.elf": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
     "payloads/a53_ppr_install.elf": "ebddc0897e4284d1a3b10458f2a82e854f7262a3243c215a1d21b0b035ea2553",
     "payloads/elfldr-ps5-1360.elf": "de5dd480d12637527ba2d75e35de851adbb59c455293fa32588c492ef6b44b81",
-    "payloads/ftpsrv-ps5.elf": "7d4b31c83eae4e056580482a3a074e1db25922efc74ac1e439473b45d71a5938",
+    "payloads/ftpsrv-ps5.elf": "41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757",
     "payloads/kexp_2026_05_25.bin": "7cfb3a8cb86db67893c360ae3531f460f800e9f24039797038e6e81fc50f18a9",
     "payloads/kstuff-ng-LICENSE.txt": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
     "payloads/kstuff-ng-NOTICE.md": "e1d5cf9e3195d20278475f2653e8d258f6637381bf66b2882656d4cf12595610",

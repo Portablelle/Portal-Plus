@@ -12,6 +12,20 @@ Enter its numeric address on the console, not `DNS_IP`, a URL, or the sample
 public DNS service. A VPS resolver must allow your home connection's public IP
 through its DNS firewall rules.
 
+### Before you change DNS: turn off automatic updates
+
+The bundled resolver blocks PlayStation service domains, but a console that
+went online with automatic DNS may already have queued a system update.
+
+1. Open **Settings → System → System Software → System Software Update and
+   Settings**.
+2. Turn **off** both **Download Update Files Automatically** and **Install
+   Update Files Automatically**.
+3. Check **Notifications → Downloads/Uploads** and cancel or delete any queued
+   system software update.
+
+Menu names can differ slightly between firmware versions.
+
 ### 1. Change DNS on the PS5
 
 1. Record your current DNS settings so you can restore them later.
