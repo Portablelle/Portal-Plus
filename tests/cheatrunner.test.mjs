@@ -57,7 +57,7 @@ test('pinned release installs, verifies readback, starts once and confirms tile 
   assert.equal(f.workChecks, 2);
 });
 test('running service is reused without config changes, downloads or duplicate delivery', async () => {
-  const f = fixture(); f.ready = true; f.version = '0.17.1'; f.busy = true;
+  const f = fixture(); f.ready = true; f.version = '0.17.2'; f.busy = true;
   const result = await installAndStartCheatRunner(f.io, f.options);
   assert.equal(result.reused, true); assert.equal(result.updatePending, true);
   assert.deepEqual(f.writes, []); assert.deepEqual(f.downloads, []); assert.deepEqual(f.sends, []);
@@ -121,7 +121,7 @@ test('startup timeout sends only once', async () => {
 });
 test('storage exception is restricted to the config; title check is read-only', async () => {
   const check = p => CheatRunnerIO.prototype.checkedPath(p);
-  check(configPath); check(base + '/releases/0.17.2/CheatRunner.elf');
+  check(configPath); check(base + '/releases/0.18.1/CheatRunner.elf');
   for (const path of ['/data/cheatrunner/cheats/game.json', '/data/cheatrunner/../other', '/user/appmeta/CHTR09999/param.json']) assert.throws(() => check(path));
   const calls = [];
   assert.equal(await CheatRunnerIO.prototype.tileRegistered.call({string:p=>p,call:async(...args)=>{calls.push(args);return 12;},close:async fd=>calls.push(['close',fd])}),true);

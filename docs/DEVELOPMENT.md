@@ -11,6 +11,7 @@ Use Node.js 20+ and Python 3.12+ (the deployment archive extractor uses the
 node --test tests/*.test.mjs
 python3 -m unittest discover -s tests -p 'test_*.py' -v
 python3 scripts/portal-manifest.py --check
+python3 scripts/payload-provenance.py --check
 ```
 
 After browser, installer or public-documentation edits, regenerate the manifest:
@@ -29,3 +30,9 @@ path confinement and source-preservation checks remain in the installers.
 See deployment/README.md for deployment, retention, rollback and DNS. Botty+
 Prowlarr/artwork setup is documented in its own repo. Do not put private console
 logs, server config, credentials or account details into public commits.
+
+Payload versions live in `payloads/versions.json`; the table in
+`THIRD_PARTY.md` is generated from it with
+`python3 scripts/payload-provenance.py --write`. Run
+`python3 scripts/payload-provenance.py --upstream` to list newer upstream
+releases. Service ports and paths are documented in docs/SERVICES.md.

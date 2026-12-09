@@ -2,8 +2,8 @@ import { PS5IO, checkedPath, sleep } from './ps5-io.js';
 import { sha256 } from './transmission.js';
 import { diagnosticError } from './diagnostics.js';
 
-export const VERSION = '0.17.2-botty.1';
-const HASH = '161b9d3111a77f3c772d57940bd03fb3f90a9f931bc77386eb85f4c2088d9807';
+export const VERSION = '0.18.1';
+const HASH = 'a5c15cb38bca88c764033a8731b13308f0db17b3ce8c30baed4c6ef5e11d5665';
 const BASE = './apps/cheatrunner/';
 const ROOT = '/data/botty/cheatrunner';
 const CONFIG = '/data/cheatrunner/config.ini';

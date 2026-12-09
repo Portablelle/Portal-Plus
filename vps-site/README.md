@@ -166,7 +166,7 @@ activation/deletion operations remain protected; checkpoint resume is unsupporte
 
 ## CheatRunner
 
-When CheatRunner is selected, LAUNCH prepares the pinned CheatRunner 0.17.2-botty.1 service on port 9999, with its
+When CheatRunner is selected, LAUNCH prepares the unmodified official CheatRunner 0.18.1 service on port 9999, with its
 original home-screen tile under **Media / Media Players** (CHTR09999). After a
 reboot, run LAUNCH before opening the tile. The Portal also exposes **Open
 CheatRunner** when the HTTP service is ready. No page is added to Botty+.

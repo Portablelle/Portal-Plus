@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-10-25",
+  "checked_on": "2026-12-09",
   "payloads": [
     {
       "file": "kstuff.elf",
@@ -39,17 +39,17 @@
     },
     {
       "file": "ProsperoMgr.elf",
-      "version": "v1.1",
-      "published_at": "2026-09-28T19:32:33Z",
-      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.1/ProsperoMgr.elf",
-      "digest": "sha256:e7a6bb544adb2fb2a61aa9cc83b0ad15f70b32d7511a3de0f1fb88812f11983c"
+      "version": "v1.2.1",
+      "published_at": "2026-11-15T07:27:00Z",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "digest": "sha256:f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
     },
     {
       "file": "ftpsrv-ps5.elf",
-      "version": "v0.21.1",
-      "published_at": "2026-08-20T17:02:45Z",
-      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.21.1/ftpsrv-ps5.elf",
-      "digest": "sha256:7d4b31c83eae4e056580482a3a074e1db25922efc74ac1e439473b45d71a5938"
+      "version": "v0.22",
+      "published_at": "2026-11-08T21:40:53Z",
+      "url": "https://github.com/ps5-payload-dev/ftpsrv/releases/download/v0.22/ftpsrv-ps5.elf",
+      "digest": "sha256:41148c2c1cad1ea9e7cfde03e389fa918e3338e896d06167346de09adbdc8757"
     }
   ]
 }
