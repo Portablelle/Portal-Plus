@@ -45,6 +45,14 @@
       "digest": "sha256:f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b"
     },
     {
+      "file": "elfldr-ps5-1360.elf",
+      "version": "v0.28",
+      "published_at": "2026-11-19T22:44:29Z",
+      "url": "https://github.com/ps5-payload-dev/elfldr/releases/download/v0.28/elfldr-ps5.elf",
+      "digest": "sha256:66968bae6159d8fb06125fcd43fb99cf64d6bfdf730c70f37a6f5d056ff63458",
+      "note": "Upstream release asset elfldr-ps5.elf, published only as vps-site/payloads/elfldr-ps5-1360.elf, the file the kexp bootstrap in vps-site/src/kexp.js maps for firmware 12.00-13.60. SHA-256 matches the published digest. Replaces a v0.24-based build."
+    },
+    {
       "file": "ftpsrv-ps5.elf",
       "version": "v0.22",
       "published_at": "2026-11-08T21:40:53Z",
