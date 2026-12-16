@@ -23,7 +23,7 @@ separate maintained copies of the Botty+ source tree.
 | File | Version | Upstream release | Published | SHA-256 | Source |
 | --- | --- | --- | --- | --- | --- |
 | `kstuff.elf` | v1.11 | [EchoStretch/kstuff-lite](https://github.com/EchoStretch/kstuff-lite) v1.11 | 2026-09-20 | `ab9a6cb4d3b1` | - |
-| `kstuff-ng.elf` | v1.04 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) v1.04 | 2026-12-04 | `e026e08c000f` | vps-site/payloads/kstuff-ng-source.tar.gz |
+| `kstuff-ng.elf` | v1.05 | [EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng) v1.05 | 2026-12-16 | `9eaf97eb17fe` | vps-site/payloads/kstuff-ng-source.tar.gz |
 | `shadowmountplus.elf` | 1.7beta12-botty.1 | [drakmor/ShadowMountPlus](https://github.com/drakmor/ShadowMountPlus) 1.7beta12 | 2026-11-08 | `6cf053a17cea` | vps-site/payloads/shadowmountplus-source.tar.gz |
 | `etaHEN-2.5B.bin` | 2.5B | [etaHEN/etaHEN](https://github.com/etaHEN/etaHEN) 2.5B | 2025-12-25 | `4845cac45095` | - |
 | `ProsperoMgr.elf` | v1.2.1 | [notmaj0r/ProsperoMgr](https://github.com/notmaj0r/ProsperoMgr) v1.2.1 | 2026-11-15 | `f9240e53ac5f` | - |
